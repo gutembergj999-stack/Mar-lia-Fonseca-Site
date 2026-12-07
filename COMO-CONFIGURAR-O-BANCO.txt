@@ -1,0 +1,47 @@
+BANCO DE DADOS NO SUPABASE (GRÁTIS)
+===================================
+Leva uns 15 minutos. Você cria um projeto grátis no Supabase, cola um script pronto e copia duas informações para a CRIE.AI.
+
+1. CRIAR A CONTA E O PROJETO
+1. Entre em supabase.com e crie a conta grátis (pode usar o GitHub ou o e-mail).
+2. Clique em New project. Nome: o nome do site. Database password: crie uma senha forte e guarde (não vai precisar dela aqui).
+3. Region: escolha South America (São Paulo). Plano: Free. Clique em Create e espere uns 2 minutos.
+Criar projeto no Supabase: https://supabase.com/dashboard/new
+
+2. CRIAR O LOGIN DE QUEM ADMINISTRA
+1. No menu do projeto, abra Authentication > Users > Add user > Create new user.
+2. Coloque o e-mail e a senha que a pessoa vai usar para entrar no painel.
+3. Marque Auto Confirm User e clique em Create user.
+4. Mais de uma pessoa vai cuidar dos pedidos (sócio, atendente)? Repita para cada e-mail. Pode ter até 5.
+Obs.: Coloque os mesmos e-mails na CRIE.AI, em "Quem vai entrar no painel". O script só libera esses e-mails. Para tirar o acesso de alguém depois, apague o usuário em Authentication > Users.
+
+3. RODAR O SCRIPT
+1. Abra SQL Editor > New query.
+2. Na CRIE.AI, clique em "Copiar script SQL" (ou abra o arquivo supabase.sql que vem na pasta do site) e cole tudo.
+3. Clique em Run. No resultado aparece cada e-mail com a situação: "Pronto: já pode entrar no painel".
+4. Se algum e-mail aparecer com "Falta criar este usuário", volte ao passo 2, crie esse usuário e rode o script de novo.
+5. Para colocar mais um administrador depois: crie o usuário, adicione o e-mail na CRIE.AI, copie o script de novo e rode.
+
+4. COPIAR O ENDEREÇO E A CHAVE PÚBLICA
+1. Abra Project Settings (engrenagem) > Data API e copie a Project URL (algo como https://abcdefgh.supabase.co).
+2. Em Project Settings > API Keys, copie a chave pública: "Publishable key" (começa com sb_publishable_) ou, nos projetos antigos, a "anon public" (começa com eyJ).
+3. Cole os dois na CRIE.AI e clique em "Testar conexão". Uma mensagem de teste vai aparecer no painel.
+Obs.: NUNCA copie a chave secreta (Secret key, sb_secret_ ou service_role). A CRIE.AI recusa essa chave, porque ela daria acesso total ao banco para qualquer pessoa.
+
+5. USAR O PAINEL
+1. Baixe o site e coloque no ar como no guia de hospedagem.
+2. O painel fica no mesmo endereço do site, com /admin no fim. Exemplo: www.seunegocio.com.br/admin. Também abre com /adm e com /painel.html.
+3. Entre com o e-mail e a senha do passo 2. Cada administrador usa o próprio login e todos veem os mesmos pedidos, agendamentos e mensagens, com status e planilha.
+4. Os pedidos continuam chegando no WhatsApp como sempre. O painel é uma cópia organizada.
+5. Loja que recebe pedidos pela sacola: o painel é o mesmo painel do lojista que aparece no MVP. Tem Pedidos (aceitar, despachar, concluir), Painel com o faturamento, Cardápio, Clientes, Cupons e Ajustes. O cliente acompanha o pedido no próprio site.
+6. No primeiro acesso, os produtos do site já entram cadastrados no Cardápio. Dali em diante você muda preço, nome, descrição e foto, marca como esgotado, adiciona e exclui itens, e o site acompanha.
+7. Em Ajustes, confira a taxa de entrega, o pedido mínimo e o tempo de entrega. Eles começam zerados. É ali também que você abre e fecha a loja.
+8. Site que agenda horário: o painel abre na Agenda, com os agendamentos de cada dia. Dá para confirmar pelo WhatsApp, cancelar (o horário volta a ficar livre no site) e adicionar um agendamento feito por telefone ou no balcão.
+9. Em "Atendimentos no mesmo horário" você diz quantas pessoas atende de uma vez (1 profissional, 2 profissionais...). O site só fecha o horário quando chega nesse número.
+10. Já tinha um site com banco de antes? Rode de novo o arquivo supabase.sql no SQL Editor para ligar a agenda. Ele não apaga nada.
+
+O QUE SABER SOBRE O PLANO GRÁTIS
+1. O plano grátis do Supabase aguenta com folga o volume de um negócio local.
+2. Se o projeto ficar cerca de uma semana sem nenhum acesso, o Supabase pode pausar. Pedidos pelo site e o uso do painel contam como acesso.
+3. Se pausar, os pedidos continuam chegando no WhatsApp normalmente. Para voltar a salvar, entre no Supabase e clique em Restore project.
+4. Esqueceu a senha do painel? No Supabase, Authentication > Users, clique no usuário e envie a recuperação de senha ou crie um usuário novo e rode o script com o novo e-mail.

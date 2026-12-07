@@ -1,0 +1,111 @@
+Este site salva cada pedido, agendamento e mensagem no seu Supabase e manda também para o WhatsApp.
+O painel do dono abre no endereço do site com /admin no final (também /adm ou /painel.html). Siga o arquivo COMO-CONFIGURAR-O-BANCO.txt se ainda não configurou.
+
+COLOCAR O SITE NO AR (GRÁTIS)
+=============================
+O site baixado é uma pasta com o index.html e as fotos. Qualquer hospedagem de site estático aceita. As três abaixo têm plano grátis; para site de cliente, a recomendada é a Cloudflare, que não coloca marca nenhuma.
+
+CLOUDFLARE PAGES (RECOMENDADO: GRÁTIS E SEM MARCA)
+Não coloca nenhuma marca no site, pode ser usado em site de cliente e não tem limite de visitas.
+1. Crie a conta grátis em dash.cloudflare.com/sign-up (dá para usar "Continuar com Google") e confirme o e-mail. Não precisa de cartão. Se logo depois ela sugerir adicionar ou comprar um domínio, pule: para o site ir ao ar não precisa.
+2. No menu da esquerda, abra Workers e Pages (em algumas contas aparece como Compute) e clique em Criar aplicação.
+3. Na aba Pages, escolha "Arrastar e soltar arquivos" (Drag and drop your files).
+4. Dê um nome ao projeto, como pizzaria-del-fiore. Ele vira o endereço pizzaria-del-fiore.pages.dev.
+5. Arraste o arquivo .zip que você baixou (não precisa descompactar) ou a pasta descompactada, e clique em Implantar (Deploy site).
+6. Em segundos o site está no ar, com cadeado e sem selo, num endereço grátis nome-do-projeto.pages.dev. Comprar domínio é opcional.
+Obs.: Para atualizar depois: abra o projeto > Criar nova implantação e envie o .zip ou a pasta nova. O endereço continua o mesmo.
+Criar conta na Cloudflare: https://dash.cloudflare.com/sign-up
+Abrir Workers e Pages: https://dash.cloudflare.com/?to=/:account/workers-and-pages
+
+NETLIFY DROP (O MAIS RÁPIDO, MAS DESLIGUE A MARCA)
+Desde agosto de 2026, os sites novos do plano grátis da Netlify mostram o selo "Powered by Netlify" no canto da tela. Dá para desligar de graça, no passo 6.
+1. Descompacte o arquivo .zip que você baixou.
+2. Abra app.netlify.com/drop no navegador.
+3. Arraste a PASTA inteira para a área indicada. Não arraste só o index.html, senão as fotos ficam de fora.
+4. Em poucos segundos o site ganha um endereço como nome-aleatorio.netlify.app.
+5. Crie a conta grátis quando o Netlify pedir. Sem conta, o site é apagado depois de pouco tempo.
+6. Para tirar o selo "Powered by Netlify": abra o site > Project configuration > General > Powered by Netlify badge, desligue e salve. Some na hora, sem enviar de novo.
+7. Em Project configuration > Change project name, troque o nome para algo como nomedonegocio.netlify.app.
+Abrir o Netlify Drop: https://app.netlify.com/drop
+Abrir meus sites no Netlify: https://app.netlify.com/
+
+VERCEL DROP (SEM MARCA; O GRÁTIS É PARA USO PESSOAL)
+O plano grátis da Vercel (Hobby) é para projetos pessoais. Para site de cliente, a Vercel pede o plano Pro; sem pagar, use a Cloudflare.
+1. Crie a conta em vercel.com/signup (dá para usar "Continuar com Google"). Escolha o plano Hobby e digite o seu nome. Não precisa de cartão.
+2. Abra vercel.com/drop.
+3. Arraste o arquivo .zip que você baixou (não precisa descompactar) ou a pasta descompactada para o meio da página.
+4. Escolha a conta (team) e digite o nome do projeto, como pizzaria-del-fiore. Clique em Deploy.
+5. O site fica em pizzaria-del-fiore.vercel.app, sem selo.
+Obs.: Para atualizar depois: abra vercel.com/dashboard, entre no projeto e solte a pasta ou o .zip novo em cima dele. Não use o vercel.com/drop de novo, porque lá ele cria outro projeto, com outro endereço.
+Abrir o Vercel Drop: https://vercel.com/drop
+Abrir o painel da Vercel: https://vercel.com/dashboard
+
+CAMINHO PROFISSIONAL: GITHUB + CLOUDFLARE (OPCIONAL)
+Para quem vai cuidar de vários sites. O site fica guardado no GitHub, com histórico de cada mudança, e a Cloudflare publica sozinha toda vez que você troca os arquivos lá. Continua grátis e liberado para site de cliente.
+1. Crie a conta grátis em github.com e clique em New repository. Dê o nome do cliente, deixe Private e clique em Create repository.
+2. Clique em "uploading an existing file". Descompacte o .zip e arraste tudo que está DENTRO da pasta do site (não a pasta em si). Clique em Commit changes.
+3. Na Cloudflare, abra Workers e Pages > Criar aplicação > aba Pages > Importar um repositório Git (Connect to Git). Autorize o GitHub e escolha o repositório.
+4. Em Framework preset deixe None, deixe o comando de build vazio e clique em Salvar e implantar.
+5. Pronto: o site fica em nome-do-projeto.pages.dev. O domínio é ligado do mesmo jeito, em Domínios personalizados.
+Obs.: Para atualizar: baixe de novo em "Levar o site" e envie os arquivos novos no mesmo repositório (Add file > Upload files > Commit changes). A Cloudflare publica a versão nova sozinha, em menos de um minuto.
+Obs.: Um projeto da Cloudflare criado arrastando o .zip não vira projeto ligado ao GitHub depois. Para mudar de caminho, crie um projeto novo pelo GitHub e ligue o domínio nele.
+Criar repositório no GitHub: https://github.com/new
+Abrir Workers e Pages: https://dash.cloudflare.com/?to=/:account/workers-and-pages
+
+CONFERIR ANTES DE ENTREGAR AO CLIENTE
+1. Abra o endereço do site no celular, com o Wi-Fi desligado, e role a página até o fim. Todas as fotos devem aparecer.
+2. Toque no botão do WhatsApp e confira se a conversa abre com o número certo do negócio.
+3. Se o site tem sacola, faça um pedido de teste e veja se a mensagem chega completa, com itens, total e endereço.
+4. Confira nome, endereço, horário e preços com o dono. O que vem do modelo é fictício.
+5. Mande o link num grupo de WhatsApp para ver a prévia: aparecem o nome e a descrição do site.
+Obs.: Entregue também o acesso da hospedagem (e do domínio, se você comprou no nome do cliente). Assim o cliente nunca fica preso a você nem à CRIE.AI.
+
+ATUALIZAR O SITE DEPOIS
+1. Edite o MVP na CRIE.AI e salve. Ele fica em Meus MVPs, no navegador onde você criou.
+2. Está em outro computador ou não acha mais o MVP? Em Meus MVPs, clique em "Abrir site baixado" e escolha o arquivo projeto-crieai.json que está nesta pasta (ou o .zip do site). O site abre no editor do jeito que foi baixado.
+3. Baixe de novo em "Levar o site" (cada download conta na sua cota).
+4. Cloudflare: abra o projeto > Criar nova implantação e envie o .zip ou a pasta. Netlify: abra o site > aba Deploys e arraste a pasta nova. Vercel: abra o projeto em vercel.com/dashboard e solte a pasta ou o .zip em cima dele (não use o vercel.com/drop, que cria outro projeto).
+Obs.: O endereço e o domínio continuam os mesmos. Só o conteúdo muda.
+Obs.: Guarde o arquivo projeto-crieai.json: é ele que permite voltar a editar o site. Não precisa mexer nele.
+
+DOMÍNIO PRÓPRIO (WWW.SEUNEGOCIO.COM.BR)
+=======================================
+Opcional. O endereço grátis da hospedagem (nome.pages.dev ou nome.netlify.app) já funciona e não custa nada. Se o cliente quiser um endereço próprio, como nomedonegocio.com.br, aí sim é pago: uma vez por ano, direto para quem registra, sem passar pela CRIE.AI.
+
+ONDE COMPRAR
+1. .com.br: registro.br, o site oficial do Brasil. Precisa de CPF ou CNPJ. Custa em torno de R$ 40 por ano (confira o valor atual no site).
+2. .com e outros: Cloudflare Registrar (preço de custo), Hostinger, GoDaddy ou Namecheap.
+3. Antes de pagar, veja o preço da RENOVAÇÃO. Algumas empresas fazem promoção no primeiro ano e cobram bem mais depois.
+4. Ative a renovação automática para não perder o domínio.
+Obs.: Dica de nome: curto, fácil de falar no telefone, sem hífen e sem letras trocadas.
+Abrir o registro.br: https://registro.br/
+
+LIGAR O DOMÍNIO NO NETLIFY
+1. No Netlify, abra o site > Domain management > Add a domain. Digite o domínio (ex.: seunegocio.com.br) e confirme.
+2. O jeito mais fácil: escolha "Set up Netlify DNS". O Netlify mostra 4 endereços de servidores DNS (nomes como dns1.p01.nsone.net).
+3. No registro.br: entre no painel, clique no domínio > DNS > Alterar servidores DNS, apague os que estiverem lá e cole os 4 do Netlify. Salve.
+4. Em outra empresa: procure por "Nameservers" ou "Servidores DNS" no painel do domínio e troque pelos do Netlify.
+5. Espere. Pode levar de alguns minutos a 24 horas (às vezes até 48 h) para funcionar em todo lugar.
+6. O cadeado (HTTPS) é ativado sozinho pelo Netlify depois que o domínio funcionar.
+Obs.: Prefere não trocar os servidores DNS? Adicione dois registros na zona DNS do domínio: tipo A, nome @ (ou vazio), valor 75.2.60.5; e tipo CNAME, nome www, valor seusite.netlify.app. Confira esses valores na tela do próprio Netlify, que mostra os números atuais.
+
+LIGAR O DOMÍNIO NO CLOUDFLARE PAGES
+1. Abra o projeto > Domínios personalizados > Configurar um domínio.
+2. Para usar o domínio sem www (seunegocio.com.br), o domínio precisa estar na Cloudflare: em Adicionar site, informe o domínio, escolha o plano Free e troque os servidores DNS no registro.br pelos 2 que a Cloudflare mostrar.
+3. Para usar só o www: crie na zona DNS do domínio um registro CNAME com nome www e valor nome-do-projeto.pages.dev.
+4. O HTTPS é ativado sozinho.
+Adicionar o domínio na Cloudflare: https://dash.cloudflare.com/?to=/:account/add-site
+Abrir Workers e Pages: https://dash.cloudflare.com/?to=/:account/workers-and-pages
+
+LIGAR O DOMÍNIO NA VERCEL
+1. Abra o projeto > Settings > Domains > Add e digite o domínio.
+2. A Vercel mostra os registros que precisa. Normalmente: tipo A, nome @, valor 76.76.21.21; e tipo CNAME, nome www, valor cname.vercel-dns.com. Use sempre o que aparecer na tela da Vercel.
+3. Adicione esses registros na zona DNS do domínio (no registro.br: domínio > DNS > Configurar zona DNS) e espere a propagação.
+
+PROBLEMAS COMUNS
+1. Apareceu "Powered by Netlify" no canto: desligue em Project configuration > General > Powered by Netlify badge, ou publique na Cloudflare, que não tem selo.
+2. O site abriu sem fotos ou sem o vídeo da rolagem: você enviou só o index.html. Envie a pasta inteira, com as pastas fotos, templates e video.
+3. O domínio não abre: a troca de DNS pode levar até 24 horas, às vezes 48. Teste no celular com o Wi-Fi desligado.
+4. Aparece "Não seguro": o cadeado é ativado sozinho alguns minutos depois que o domínio funciona. Espere e recarregue.
+5. Não consigo entrar no painel: confira se o e-mail é o mesmo do script e se você rodou o script depois de criar o usuário.
+6. Os pedidos não aparecem no painel: teste a conexão de novo na CRIE.AI e veja se o projeto do Supabase não está pausado.
